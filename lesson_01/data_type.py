@@ -78,7 +78,7 @@ print(f"Year: {text6[2]}, month: {text6[1]}, day: {text6[0]}")
 date = '16.12.2026'
 day, month, year = date.split('.')
 print(f"Year: {year}, month: {month}, day: {date}")
-
+#===============
 
 
 
