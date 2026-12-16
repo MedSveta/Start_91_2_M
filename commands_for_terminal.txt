@@ -1,0 +1,8 @@
+git remote remove origin # отвязать проект от чужого репозитория
+
+cd c:/vbghty # переход в нужную директорию
+
+pip install pytest # установка одной библиотеки
+
+pip install -r requirements.txt # установка нескольких библиотек из файла
+
